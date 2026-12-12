@@ -129,3 +129,6 @@ endmap
 
 map snowy_forest
 endmap
+
+map trainstation
+endmap
